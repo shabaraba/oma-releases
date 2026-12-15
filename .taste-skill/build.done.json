@@ -1,0 +1,11 @@
+{
+ "page": "index.html",
+ "url": null,
+ "root": null,
+ "kind": "software",
+ "category": "Web and local file workspace for macOS",
+ "primary": "公開の知らせを受け取る",
+ "rounds": 3,
+ "start": "2026-12-14T06:47:08.395Z",
+ "by": "gate.mjs --start"
+}

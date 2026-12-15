@@ -1,0 +1,22 @@
+[
+ {
+  "check": "container-edges",
+  "target": "section#workspace > div.mo-lc__stage",
+  "reason": "the stage layer is injected by the dealt moment line-carries-colour from assets/moments, not written by the page"
+ },
+ {
+  "check": "hero-lines",
+  "target": "section.hero h1",
+  "reason": "the stress test fills the h1 to 45 full-width Japanese characters (7 lines); the real h1 is 23 characters and sets in the kit's quiet h1 size"
+ },
+ {
+  "check": "hero-maxchars",
+  "target": "section.hero.hero--split section.hero.hero--split",
+  "reason": "the stress test fills the h1 to 45 full-width Japanese characters; the real h1 is 23 characters and the hero ends on the first screen at 390"
+ },
+ {
+  "check": "copy-headings",
+  "target": "h2#features-h",
+  "reason": "the heading names the product (Oma) and a section noun (機能); the check reads English nouns and cannot parse Japanese headings"
+ }
+]
